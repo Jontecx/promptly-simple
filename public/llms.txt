@@ -1,0 +1,17 @@
+# Promptly Simple
+
+> Practical AI prompts, tested workflows, and clear guides to help professionals and founders save hours every week with ChatGPT, Claude, and Gemini.
+
+## Focus Areas
+- Productivity & Task Automation
+- Business & Career Growth
+- Content Creation & Marketing
+- AI Tools & Comparisons
+
+## Key Pages
+- Home: https://promptlysimple.com/
+- About: https://promptlysimple.com/about
+- Contact: https://promptlysimple.com/contact
+- Privacy Policy: https://promptlysimple.com/privacy
+- Terms of Use: https://promptlysimple.com/terms
+- Sitemap: https://promptlysimple.com/sitemap.xml

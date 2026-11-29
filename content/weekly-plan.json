@@ -1,0 +1,40 @@
+{
+  "weeklyDirective": {
+    "weekTheme": "Practical AI prompts for small business operations, inbox zero, client communication, and workflow automation.",
+    "targetAudience": "Founders, managers, freelancers, and everyday professionals looking for practical AI shortcuts.",
+    "toneGuidelines": "Clear American English, direct and practical, zero hype or robotic cliches.",
+    "priorityCategories": [
+      "Productivity",
+      "Business & Career",
+      "Content Creation",
+      "AI Tools"
+    ],
+    "updatedAt": "2026-11-28T22:00:00.000Z"
+  },
+  "queue": [
+    {
+      "id": "en-seed-1",
+      "dayOfWeek": "Scheduled",
+      "scheduledDate": "2026-11-29",
+      "slot": "09:00",
+      "title": "5 ChatGPT Prompts to Turn Raw Spreadsheet Data Into Clear Executive Insights",
+      "slug": "5-chatgpt-prompts-turn-spreadsheet-data-into-executive-insights",
+      "category": "Productivity",
+      "angle": "Helping managers and small business owners interpret CSV exports without complex formulas.",
+      "promptFocus": "Anomaly detection, monthly trend summaries, and action-ready board bullets.",
+      "status": "pending"
+    },
+    {
+      "id": "en-seed-2",
+      "dayOfWeek": "Scheduled",
+      "scheduledDate": "2026-11-30",
+      "slot": "09:00",
+      "title": "How to Use AI Prompts to Tailor Your Resume and Cover Letter Without Sounding Fake",
+      "slug": "ai-prompts-tailor-resume-cover-letter-without-sounding-fake",
+      "category": "Business & Career",
+      "angle": "ATS keyword alignment and authentic achievement rewriting for job seekers.",
+      "promptFocus": "Job description gap analysis, quantifiable bullet rewrites, and concise cover letters.",
+      "status": "pending"
+    }
+  ]
+}
