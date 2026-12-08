@@ -39,6 +39,20 @@
       "status": "published",
       "publishedAt": "2026-12-01T12:00:50.374Z",
       "publishedUrl": "https://promptlysimple.com/blog/ai-prompts-tailor-resume-cover-letter-without-sounding-fake"
+    },
+    {
+      "id": "auto-1796731241263",
+      "dayOfWeek": "Automático",
+      "scheduledDate": "2026-12-08",
+      "slot": "09:00",
+      "title": "3 AI Prompts to Achieve Inbox Zero and Categorize Client Requests Automatically",
+      "slug": "3-ai-prompts-to-achieve-inbox-zero-and-categorize-client-requests-automatically",
+      "category": "Productivity",
+      "angle": "A practical guide for busy professionals to use AI to summarize, prioritize, and draft responses for a cluttered inbox without manual sorting.",
+      "promptFocus": "Step-by-step prompts for high-volume email summarization, urgent action-item extraction, and tone-matched reply templates for recurring client inquiries.",
+      "status": "published",
+      "publishedAt": "2026-12-08T12:01:04.122Z",
+      "publishedUrl": "https://promptlysimple.com/blog/3-ai-prompts-to-achieve-inbox-zero-and-categorize-client-requests-automatically"
     }
   ]
 }
