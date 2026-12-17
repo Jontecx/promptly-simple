@@ -42,7 +42,14 @@ export default function TermsPage() {
         </section>
 
         <section>
-          <h2 className="text-lg font-bold text-gray-900">4. Contact</h2>
+          <h2 className="text-lg font-bold text-gray-900">4. Affiliate Links &amp; Advertising Disclosure</h2>
+          <p className="mt-2">
+            To keep {SITE_CONFIG.name} free, our articles may include clearly labeled affiliate partner links (such as Notion) and advertisements served by Google AdSense or partner networks. If you sign up through an affiliate link, we may earn a commission at no extra cost to you. Editorial guides are independent and not influenced by affiliate partnerships.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-lg font-bold text-gray-900">5. Contact</h2>
           <p className="mt-2">
             Questions about these Terms may be sent via our{" "}
             <Link href="/contact" className="text-brand-blue underline">
