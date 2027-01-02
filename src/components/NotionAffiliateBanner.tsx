@@ -1,6 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 
-const NOTION_AFFILIATE_URL = "https://affiliate.notion.so/itwialf6bth";
+const NOTION_AFFILIATE_URL = "https://affiliate.notion.so/itwialf6bthf";
 
 interface NotionAffiliateBannerProps {
   variant?: "inline" | "compact";
